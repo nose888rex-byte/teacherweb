@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Supercars Gallery — Más allá de la velocidad</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Orbitron:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header" id="top">
+    <div class="header__inner">
+      <a href="#top" class="logo">
+        <span class="logo__white">SUPERCARS</span>
+        <span class="logo__accent">GALLERY</span>
+      </a>
+      <nav class="nav" aria-label="Principal">
+        <a href="#top">Inicio</a>
+        <a href="#gallery">Galería</a>
+        <a href="#about">Nosotros</a>
+        <a href="#contact">Contacto</a>
+      </nav>
+      <button type="button" class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero__grid">
+        <div class="hero__copy">
+          <h1 class="hero__title">
+            <span>MÁS ALLÁ DE LA VELOCIDAD.</span>
+            <span>MÁS ALLÁ DEL LUJO.</span>
+          </h1>
+          <p class="hero__lede">
+            Hiperdeportivos y gran turismo seleccionados de las marcas más icónicas. Ingeniería como arte, para quienes exigen lo extraordinario.
+          </p>
+          <a class="btn btn--outline" href="#gallery">Descubrir</a>
+        </div>
+        <div class="hero__visual">
+          <div class="hero-tilt" id="heroTilt">
+            <div class="hero-tilt__inner">
+              <div
+                class="interactive-media interactive-media--hero"
+                data-video="media/videos/porsche-gt3rs.mp4"
+                data-video-remote="https://assets.mixkit.co/videos/preview/mixkit-sportscar-driving-through-the-desert-17672-large.mp4"
+              >
+                <div class="interactive-media__stack">
+                  <img
+                    class="interactive-media__img interactive-media__img--base"
+                    src="Imagenes/Porsche 911 Turbo S 3.jpg"
+                    alt="Porsche 911 GT3 RS"
+                    width="900"
+                    height="600"
+                    loading="eager"
+                  />
+                  <img
+                    class="interactive-media__img interactive-media__img--alt"
+                    src="Imagenes/Porsche 911 Turbo S 1.jpg"
+                    alt="Porsche en pista, vista alternativa"
+                    width="900"
+                    height="600"
+                    loading="lazy"
+                  />
+                  <img
+                    class="interactive-media__img interactive-media__img--tercera"
+                    src="Imagenes/Porsche 911 Turbo S 3.jpg"
+                    data-fallback-src="https://images.unsplash.com/photo-1580274450414-faec03a913d0?auto=format&fit=crop&w=900&q=80"
+                    alt="Porsche 911 GT3 RS, tercera vista"
+                    width="900"
+                    height="600"
+                    loading="lazy"
+                  />
+                  <video class="interactive-media__video" playsinline controls preload="none"></video>
+                </div>
+                <button type="button" class="interactive-media__close" aria-label="Cerrar vídeo">&times;</button>
+                <span class="interactive-media__hint">Pasa el cursor: 2.ª foto · 5 s: 3.ª vista · Clic: vídeo</span>
+              </div>
+              <div class="hero-tilt__caption">
+                <span class="hero-tilt__badge">Destacado</span>
+                <p class="hero-tilt__name">Porsche 911 GT3 RS</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="collection" id="gallery">
+      <h2 class="section-title">Colección Supercar</h2>
+      <div class="filters" role="group" aria-label="Filtrar por marca">
+        <button type="button" class="filter-btn is-active" data-filter="all">Todos</button>
+        <button type="button" class="filter-btn" data-filter="ferrari">Ferrari</button>
+        <button type="button" class="filter-btn" data-filter="lamborghini">Lamborghini</button>
+        <button type="button" class="filter-btn" data-filter="porsche">Porsche</button>
+        <button type="button" class="filter-btn" data-filter="mclaren">McLaren</button>
+        <button type="button" class="filter-btn" data-filter="koenigsegg">Koenigsegg</button>
+      </div>
+
+      <div class="car-grid">
+        <article class="car-card" data-brand="ferrari">
+          <div
+            class="interactive-media"
+            data-video="media/videos/ferrari-488.mp4"
+            data-video-remote="https://assets.mixkit.co/videos/preview/mixkit-black-supercar-driving-on-the-highway-41573-large.mp4"
+          >
+            <div class="interactive-media__stack">
+              <img class="interactive-media__img interactive-media__img--base" src="Imagenes/Ferrari 488 GTB 1.jpg" alt="Ferrari 488" loading="lazy" />
+              <img class="interactive-media__img interactive-media__img--alt" src="Imagenes/Ferrari 488 GTB 2.jpg" alt="Ferrari 488, otro ángulo" loading="lazy" />
+              <img
+                class="interactive-media__img interactive-media__img--tercera"
+                src="Imagenes/Ferrari 488 GTB3.jpg"
+                data-fallback-src="https://images.unsplash.com/photo-1593585382920-285c4e1d2468?auto=format&fit=crop&w=800&q=80"
+                alt="Ferrari 488, tercera vista"
+                loading="lazy"
+              />
+              <video class="interactive-media__video" playsinline controls preload="none"></video>
+            </div>
+            <button type="button" class="interactive-media__close" aria-label="Cerrar vídeo">&times;</button>
+            <span class="interactive-media__hint">Pasa el cursor: 2.ª foto · 5 s: 3.ª vista · Clic: vídeo</span>
+          </div>
+          <div class="car-card__body">
+            <h3 class="car-card__title">Ferrari 488 GTB</h3>
+            <p class="car-card__desc">V8 biturbo con dinámica afilada y presencia Rosso inconfundible.</p>
+            <p class="car-card__price">285.000 USD</p>
+            <div class="car-card__stats">
+              <div class="stat"><i class="fa-solid fa-gauge-high" aria-hidden="true"></i><span>661 CV</span></div>
+              <div class="stat"><i class="fa-solid fa-stopwatch" aria-hidden="true"></i><span>2,8 s 0–100</span></div>
+              <div class="stat"><i class="fa-solid fa-road" aria-hidden="true"></i><span>330 km/h</span></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="car-card" data-brand="lamborghini">
+          <div
+            class="interactive-media"
+            data-video="media/videos/lamborghini-huracan.mp4"
+            data-video-remote="https://assets.mixkit.co/videos/preview/mixkit-supercar-driving-on-a-forest-road-41574-large.mp4"
+          >
+            <div class="interactive-media__stack">
+              <img class="interactive-media__img interactive-media__img--base" src="Imagenes/Lamborghini Huracán EVO 1.jpg" alt="Lamborghini Huracán" loading="lazy" />
+              <img class="interactive-media__img interactive-media__img--alt" src="Imagenes/Lamborghini Huracán EVO 2.jpg" alt="Lamborghini Huracán, otro ángulo" loading="lazy" />
+              <img
+                class="interactive-media__img interactive-media__img--tercera"
+                src="Imagenes/Lamborghini Huracán EVO 3.jpg"
+                data-fallback-src="https://images.unsplash.com/photo-1511910849309-0dffb2f2c4a0?auto=format&fit=crop&w=800&q=80"
+                alt="Lamborghini Huracán, tercera vista"
+                loading="lazy"
+              />
+              <video class="interactive-media__video" playsinline controls preload="none"></video>
+            </div>
+            <button type="button" class="interactive-media__close" aria-label="Cerrar vídeo">&times;</button>
+            <span class="interactive-media__hint">Pasa el cursor: 2.ª foto · 5 s: 3.ª vista · Clic: vídeo</span>
+          </div>
+          <div class="car-card__body">
+            <h3 class="car-card__title">Lamborghini Huracán EVO</h3>
+            <p class="car-card__desc">V10 atmosférico y diseño angular de Sant’Agata Bolognese.</p>
+            <p class="car-card__price">242.000 USD</p>
+            <div class="car-card__stats">
+              <div class="stat"><i class="fa-solid fa-gauge-high" aria-hidden="true"></i><span>631 CV</span></div>
+              <div class="stat"><i class="fa-solid fa-stopwatch" aria-hidden="true"></i><span>2,9 s 0–100</span></div>
+              <div class="stat"><i class="fa-solid fa-road" aria-hidden="true"></i><span>325 km/h</span></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="car-card" data-brand="porsche">
+          <div
+            class="interactive-media"
+            data-video="media/videos/porsche-911-turbo.mp4"
+            data-video-remote="https://assets.mixkit.co/videos/preview/mixkit-sportscar-on-a-highway-at-sunset-40768-large.mp4"
+          >
+            <div class="interactive-media__stack">
+              <img class="interactive-media__img interactive-media__img--base" src="Imagenes/Porsche 911 Turbo S 1.jpg" alt="Porsche 911" loading="lazy" />
+              <img class="interactive-media__img interactive-media__img--alt" src="Imagenes/Porsche 911 Turbo S 2.jpg" alt="Porsche 911, otro ángulo" loading="lazy" />
+              <img
+                class="interactive-media__img interactive-media__img--tercera"
+                src="Imagenes/Porsche 911 Turbo S 3.jpg"
+                data-fallback-src="https://images.unsplash.com/photo-1614200187524-dc4118d33b42?auto=format&fit=crop&w=800&q=80"
+                alt="Porsche 911, tercera vista"
+                loading="lazy"
+              />
+              <video class="interactive-media__video" playsinline controls preload="none"></video>
+            </div>
+            <button type="button" class="interactive-media__close" aria-label="Cerrar vídeo">&times;</button>
+            <span class="interactive-media__hint">Pasa el cursor: 2.ª foto · 5 s: 3.ª vista · Clic: vídeo</span>
+          </div>
+          <div class="car-card__body">
+            <h3 class="car-card__title">Porsche 911 Turbo S</h3>
+            <p class="car-card__desc">Tracción total, par brutal y silueta atemporal: superdeportivo para el día a día.</p>
+            <p class="car-card__price">230.000 USD</p>
+            <div class="car-card__stats">
+              <div class="stat"><i class="fa-solid fa-gauge-high" aria-hidden="true"></i><span>640 CV</span></div>
+              <div class="stat"><i class="fa-solid fa-stopwatch" aria-hidden="true"></i><span>2,6 s 0–100</span></div>
+              <div class="stat"><i class="fa-solid fa-road" aria-hidden="true"></i><span>330 km/h</span></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="car-card" data-brand="mclaren">
+          <div
+            class="interactive-media"
+            data-video="media/videos/mclaren-720s.mp4"
+            data-video-remote="https://assets.mixkit.co/videos/preview/mixkit-white-supercar-driving-on-a-highway-41572-large.mp4"
+          >
+            <div class="interactive-media__stack">
+              <img class="interactive-media__img interactive-media__img--base" src="Imagenes/McLaren 720S 1.jpg" alt="McLaren" loading="lazy" />
+              <img class="interactive-media__img interactive-media__img--alt" src="Imagenes/McLaren 720S 2.jpg" alt="McLaren, otro ángulo" loading="lazy" />
+              <img
+                class="interactive-media__img interactive-media__img--tercera"
+                src="Imagenes/McLaren 720S3.jpg"
+                data-fallback-src="https://images.unsplash.com/photo-1619405399517-d11ffe427358?auto=format&fit=crop&w=800&q=80"
+                alt="McLaren, tercera vista"
+                loading="lazy"
+              />
+              <video class="interactive-media__video" playsinline controls preload="none"></video>
+            </div>
+            <button type="button" class="interactive-media__close" aria-label="Cerrar vídeo">&times;</button>
+            <span class="interactive-media__hint">Pasa el cursor: 2.ª foto · 5 s: 3.ª vista · Clic: vídeo</span>
+          </div>
+          <div class="car-card__body">
+            <h3 class="car-card__title">McLaren 720S</h3>
+            <p class="car-card__desc">Monocell II en carbono y puertas diédro: velocidad que desafía la física.</p>
+            <p class="car-card__price">310.000 USD</p>
+            <div class="car-card__stats">
+              <div class="stat"><i class="fa-solid fa-gauge-high" aria-hidden="true"></i><span>710 CV</span></div>
+              <div class="stat"><i class="fa-solid fa-stopwatch" aria-hidden="true"></i><span>2,8 s 0–100</span></div>
+              <div class="stat"><i class="fa-solid fa-road" aria-hidden="true"></i><span>341 km/h</span></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="car-card" data-brand="ferrari">
+          <div
+            class="interactive-media"
+            data-video="media/videos/ferrari-sf90.mp4"
+            data-video-remote="https://assets.mixkit.co/videos/preview/mixkit-luxury-white-supercar-driving-at-night-41571-large.mp4"
+          >
+            <div class="interactive-media__stack">
+              <img class="interactive-media__img interactive-media__img--base" src="Imagenes/Ferrari SF90 Stradale 1.jpg" alt="Ferrari SF90" loading="lazy" />
+              <img class="interactive-media__img interactive-media__img--alt" src="Imagenes/Ferrari SF90 Stradale 2.jpg" alt="Ferrari SF90, otro ángulo" loading="lazy" />
+              <img
+                class="interactive-media__img interactive-media__img--tercera"
+                src="imagenes/Ferrari SF90 Stradale 3.jpg"
+                data-fallback-src="https://images.unsplash.com/photo-1592198084033-aade902d1aae?auto=format&fit=crop&w=800&q=80"
+                alt="Ferrari SF90, tercera vista"
+                loading="lazy"
+              />
+              <video class="interactive-media__video" playsinline controls preload="none"></video>
+            </div>
+            <button type="button" class="interactive-media__close" aria-label="Cerrar vídeo">&times;</button>
+            <span class="interactive-media__hint">Pasa el cursor: 2.ª foto · 5 s: 3.ª vista · Clic: vídeo</span>
+          </div>
+          <div class="car-card__body">
+            <h3 class="car-card__title">Ferrari SF90 Stradale</h3>
+            <p class="car-card__desc">Híbrido enchufable con recuperación de energía derivada de la F1.</p>
+            <p class="car-card__price">528.000 USD</p>
+            <div class="car-card__stats">
+              <div class="stat"><i class="fa-solid fa-gauge-high" aria-hidden="true"></i><span>986 CV</span></div>
+              <div class="stat"><i class="fa-solid fa-stopwatch" aria-hidden="true"></i><span>2,5 s 0–100</span></div>
+              <div class="stat"><i class="fa-solid fa-road" aria-hidden="true"></i><span>340 km/h</span></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="car-card" data-brand="lamborghini">
+          <div
+            class="interactive-media"
+            data-video="media/videos/lamborghini-aventador.mp4"
+            data-video-remote="https://assets.mixkit.co/videos/preview/mixkit-sportscar-driving-through-the-desert-17672-large.mp4"
+          >
+            <div class="interactive-media__stack">
+              <img class="interactive-media__img interactive-media__img--base" src="Imagenes/Lamborghini Aventador SVJ 1.jpg" alt="Lamborghini Aventador" loading="lazy" />
+              <img class="interactive-media__img interactive-media__img--alt" src="Imagenes/Lamborghini Aventador SVJ 2.jpg" alt="Lamborghini Aventador, otro ángulo" loading="lazy" />
+              <img
+                class="interactive-media__img interactive-media__img--tercera"
+                src="Imagenes/Lamborghini Aventador SVJ 3.jpg"
+                data-fallback-src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?auto=format&fit=crop&w=800&q=80"
+                alt="Lamborghini Aventador, tercera vista"
+                loading="lazy"
+              />
+              <video class="interactive-media__video" playsinline controls preload="none"></video>
+            </div>
+            <button type="button" class="interactive-media__close" aria-label="Cerrar vídeo">&times;</button>
+            <span class="interactive-media__hint">Pasa el cursor: 2.ª foto · 5 s: 3.ª vista · Clic: vídeo</span>
+          </div>
+          <div class="car-card__body">
+            <h3 class="car-card__title">Lamborghini Aventador SVJ</h3>
+            <p class="car-card__desc">V12 insignia con aerodinámica ALA: presencia de pista y récords en Nürburgring.</p>
+            <p class="car-card__price">517.000 USD</p>
+            <div class="car-card__stats">
+              <div class="stat"><i class="fa-solid fa-gauge-high" aria-hidden="true"></i><span>759 CV</span></div>
+              <div class="stat"><i class="fa-solid fa-stopwatch" aria-hidden="true"></i><span>2,8 s 0–100</span></div>
+              <div class="stat"><i class="fa-solid fa-road" aria-hidden="true"></i><span>350 km/h</span></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="car-card" data-brand="koenigsegg">
+          <div
+            class="interactive-media"
+            data-video="media/videos/koenigsegg-jesko.mp4"
+            data-video-remote="videos/koenigsegg-jesko-remote.mp4"
+          >
+            <div class="interactive-media__stack">
+              <img class="interactive-media__img interactive-media__img--base" src="Imagenes/Koenigsegg Jesko Absolut 1.jpg" alt="Koenigsegg Jesko" loading="lazy" />
+              <img class="interactive-media__img interactive-media__img--alt" src="Imagenes/Koenigsegg Jesko Absolut 3.jpg" alt="Koenigsegg Jesko, otro ángulo" loading="lazy" />
+              <img
+                class="interactive-media__img interactive-media__img--tercera"
+                src="Imagenes/Koenigsegg Jesko Absolut 3.jpg"
+                data-fallback-src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=800&q=80"
+                alt="Koenigsegg Jesko, tercera vista"
+                loading="lazy"
+              />
+              <video class="interactive-media__video" playsinline controls preload="none"></video>
+            </div>
+            <button type="button" class="interactive-media__close" aria-label="Cerrar vídeo">&times;</button>
+            <span class="interactive-media__hint">Pasa el cursor: 2.ª foto · 5 s: 3.ª vista · Clic: vídeo</span>
+          </div>
+          <div class="car-card__body">
+            <h3 class="car-card__title">Koenigsegg Jesko Absolut</h3>
+            <p class="car-card__desc">Hiperdeportivo sueco con V8 biturbo de 5,0 litros y aerodinámica extrema pensada para récords de velocidad.</p>
+            <p class="car-card__price">Desde 3.400.000 USD</p>
+            <div class="car-card__stats">
+              <div class="stat"><i class="fa-solid fa-gauge-high" aria-hidden="true"></i><span>1600 CV</span></div>
+              <div class="stat"><i class="fa-solid fa-stopwatch" aria-hidden="true"></i><span>2,5 s 0–100</span></div>
+              <div class="stat"><i class="fa-solid fa-road" aria-hidden="true"></i><span>483 km/h</span></div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <h2 class="section-title section-title--left">Sobre nuestra galería de lujo</h2>
+      <div class="about__grid">
+        <div class="about__text">
+          <p>
+            Supercars Gallery es un espacio privado de intermediación y exposición dedicado a los automóviles de producción y series limitadas más exclusivos. Nuestros especialistas certifican la procedencia, coordinan inspecciones y conectan a coleccionistas con vehículos que marcan época: desde iconos V12 analógicos hasta hiperdeportivos híbridos y joyas de ingeniería como Koenigsegg.
+          </p>
+          <p>
+            Tanto si es tu primer superdeportivo como si amplías una colección multimarca, ofrecemos discreción, logística premium e información de mercado basada en transacciones reales.
+          </p>
+        </div>
+        <div
+          class="interactive-media interactive-media--about"
+          data-video="media/videos/galeria-about.mp4"
+          data-video-remote="https://assets.mixkit.co/videos/preview/mixkit-sportscar-on-a-highway-at-sunset-40768-large.mp4"
+        >
+          <div class="interactive-media__stack">
+            <img class="interactive-media__img interactive-media__img--base" src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=900&q=80" alt="Detalle de deportivo de lujo" loading="lazy" />
+            <img class="interactive-media__img interactive-media__img--alt" src="https://images.unsplash.com/photo-1489824904134-891ab64532f1?auto=format&fit=crop&w=900&q=80" alt="Deportivo de lujo, otra perspectiva" loading="lazy" />
+            <img
+              class="interactive-media__img interactive-media__img--tercera"
+              src="media/imagenes/about-3.jpg"
+              data-fallback-src="https://images.unsplash.com/photo-1503376780453-d21b4d9b2d58?auto=format&fit=crop&w=900&q=80"
+              alt="Galería, tercera vista"
+              loading="lazy"
+            />
+            <video class="interactive-media__video" playsinline controls preload="none"></video>
+          </div>
+          <button type="button" class="interactive-media__close" aria-label="Cerrar vídeo">&times;</button>
+          <span class="interactive-media__hint">Pasa el cursor: 2.ª foto · 5 s: 3.ª vista · Clic: vídeo</span>
+        </div>
+      </div>
+      <div class="about__stats">
+        <div class="about-stat">
+          <span class="about-stat__value">50+</span>
+          <span class="about-stat__label">Superdeportivos</span>
+        </div>
+        <div class="about-stat">
+          <span class="about-stat__value">16</span>
+          <span class="about-stat__label">Marcas</span>
+        </div>
+        <div class="about-stat">
+          <span class="about-stat__value">1000+</span>
+          <span class="about-stat__label">CV de media</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="feedback" id="contact">
+      <h2 class="section-title">Comentarios y contacto</h2>
+      <div class="feedback__grid">
+        <div class="feedback__cards">
+          <div class="info-card">
+            <div class="info-card__icon"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></div>
+            <div>
+              <h3 class="info-card__title">Ubicación</h3>
+              <p class="info-card__text">Argelia, Argel</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-card__icon"><i class="fa-solid fa-phone" aria-hidden="true"></i></div>
+            <div>
+              <h3 class="info-card__title">Teléfono</h3>
+              <p class="info-card__text">+213 555 012 489</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-card__icon"><i class="fa-solid fa-envelope" aria-hidden="true"></i></div>
+            <div>
+              <h3 class="info-card__title">Correo</h3>
+              <p class="info-card__text">concierge@supercars.gallery</p>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" action="#" method="post">
+          <label class="contact-form__label" for="name">Nombre</label>
+          <input class="contact-form__input" id="name" name="name" type="text" autocomplete="name" placeholder="Tu nombre" required />
+
+          <label class="contact-form__label" for="email">Correo electrónico</label>
+          <input class="contact-form__input" id="email" name="email" type="email" autocomplete="email" placeholder="tu@correo.com" required />
+
+          <label class="contact-form__label" for="message">Mensaje</label>
+          <textarea class="contact-form__input contact-form__textarea" id="message" name="message" rows="5" placeholder="Cuéntanos qué vehículo buscas…" required></textarea>
+
+          <button type="submit" class="btn btn--solid">Enviar mensaje</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer__copy">© 2024 SUPERCARS GALLERY. Todos los derechos reservados.</p>
+    <div class="footer__social">
+      <a href="#" class="social" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+      <a href="#" class="social" aria-label="Twitter"><i class="fa-brands fa-twitter" aria-hidden="true"></i></a>
+      <a href="#" class="social" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

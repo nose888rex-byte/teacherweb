@@ -1,0 +1,18 @@
+Esta carpeta es la que usa la web para los MP4 (rutas relativas: media/Videos/…).
+
+Renombra tus archivos exactamente así (incluidos espacios y la «á» de Huracán):
+
+  Ferrari 488 GT8.mp4
+  Ferrari SF90 Stradale.mp4
+  Lamborghini Huracán Evo.mp4
+  Lamborghini Aventador SVJ.mp4
+  Porsche 911 Turbo S.mp4
+  Mclaren 1205.mp4
+  Koenigsegg Jesko absolut.mp4
+
+Además, si quieres vídeo local en el hero y en Nosotros:
+
+  porsche-gt3rs.mp4
+  galeria-about.mp4
+
+Si «Mclaren 1205» era un error y quieres decir McLaren 720S, renombra el archivo a Mclaren 1205.mp4 igualmente o cambia data-video en index.html al nombre real de tu archivo.

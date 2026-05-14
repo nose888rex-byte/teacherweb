@@ -1,0 +1,43 @@
+Carpeta media — imágenes y vídeos locales
+========================================
+
+**Vídeos:** carpeta `media/Videos/` (V mayúscula, como en tu PC). Rutas relativas a `index.html`.
+
+**Imágenes 3.ª vista:** carpeta `media/imagenes/`.
+
+Los nombres de archivo deben coincidir con lo que pone `data-video` en `index.html` (o renombra tus MP4 para que coincidan con la lista de abajo).
+
+### Imágenes tercera vista (`media/imagenes/`)
+
+- `porsche-gt3rs-3.jpg`
+- `ferrari-488-3.jpg`
+- `lamborghini-huracan-3.jpg`
+- `porsche-911-3.jpg`
+- `mclaren-720s-3.jpg`
+- `ferrari-sf90-3.jpg`
+- `lamborghini-aventador-3.jpg`
+- `koenigsegg-jesko-3.jpg`
+- `about-3.jpg`
+
+### Vídeos (`media/Videos/`)
+
+**Hero y Nosotros** (sin cambio si no enviaste vídeo para ellos):
+
+- `porsche-gt3rs.mp4` — hero inicio
+- `galeria-about.mp4` — sección Nosotros
+
+**Galería** (nombres tal como en `index.html`; renombra tus `.mp4` para que coincidan, incluidos espacios y mayúsculas):
+
+- `Ferrari 488 GT8.mp4`
+- `Lamborghini Huracán Evo.mp4`
+- `Porsche 911 Turbo S.mp4`
+- `Mclaren 1205.mp4`
+- `Ferrari SF90 Stradale.mp4`
+- `Lamborghini Aventador SVJ.mp4`
+- `Koenigsegg Jesko absolut.mp4`
+
+### Comportamiento
+
+1. Hover: segunda foto.
+2. 5 s con el cursor: tercera foto.
+3. Clic: vídeo local; si falla, `data-video-remote` en `index.html`.
